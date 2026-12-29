@@ -2,20 +2,20 @@
 class LintcruxCli < Formula
   desc "Headless RTL lint runner for CI pipelines"
   homepage "https://lintcrux.app/"
-  version "1.2.0"
+  version "2.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://updates.lintcrux.app/1.2.0/lintcrux-cli-1.2.0-macos-arm64.zip"
-      sha256 "65953f818137c9e17ad7e6477de0ca53a31aed4970f3c1fe052c5b43f6cd703c"
+      url "https://updates.lintcrux.app/2.0.0/lintcrux-cli-2.0.0-macos-arm64.zip"
+      sha256 "5773bc2cd10f03a24f2d102f516bf322f2dc69b1e10939324b2bdbaa7e7e29fd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://updates.lintcrux.app/1.2.0/lintcrux-cli-1.2.0-linux-x64.tar.gz"
-      sha256 "328bc276171b99240c158ebd138b616cf69e46dfc0fbd4f96b2d75fc64ed3769"
+      url "https://updates.lintcrux.app/2.0.0/lintcrux-cli-2.0.0-linux-x64.tar.gz"
+      sha256 "e5080ebf3b6c7ae06e1e75ef11705eb572ec1927fc9adfa7794016f205d26e56"
     end
   end
 

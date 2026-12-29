@@ -2,20 +2,20 @@
 class SimcruxCli < Formula
   desc "Headless HDL regression runner for CI pipelines"
   homepage "https://simcrux.app/"
-  version "1.2.0"
+  version "2.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://updates.simcrux.app/1.2.0/simcrux-cli-1.2.0-macos-arm64.zip"
-      sha256 "b7287c335820ff47b71bcd896faa3d8fe0a5b375f091a5a48a5615268ced1e42"
+      url "https://updates.simcrux.app/2.0.0/simcrux-cli-2.0.0-macos-arm64.zip"
+      sha256 "f5636747af9fb86f0176bb01674ea3fa0715e45def481cf9fd7b957a03639cc1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://updates.simcrux.app/1.2.0/simcrux-cli-1.2.0-linux-x64.tar.gz"
-      sha256 "87ab808a5824439ce2a5d18d8703fd719397622098beec98ccddbf31fdf3db2b"
+      url "https://updates.simcrux.app/2.0.0/simcrux-cli-2.0.0-linux-x64.tar.gz"
+      sha256 "b8549a91e2d712bb56e120eea7748487979f9cdeb82a403e63d34fa768c72d6f"
     end
   end
 
